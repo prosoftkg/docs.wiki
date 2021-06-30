@@ -1,9 +1,7 @@
 # Tables
 ## Zakaz
-* `created_by`
-* `created_at`
-* `updated_at`
 * `address` varchar 255
+* `phone` varchar 20
 * `lat` float //starting point
 * `lng` float
 * `paytype` tinyint
@@ -12,9 +10,11 @@
 * `started_at`
 * `finished_at`
 * `duration` smallint 4
+* `created_by`
+* `created_at`
+* `updated_at`
 * `canceled_at`
 * `canceled_by`
-* `phone` varchar 20
 
 ## Serviceman
 * `user_id`
@@ -38,6 +38,24 @@
 * `created_at`
 
 ## Destination
+* `address` varchar 255
+* `note` varchar 255
+* `lat`
+* `lng`
+* `zakaz_id`
+* `priority` tinyInt 2
+* `arrived_at`
+* `canceled_at`
+
+## User
+* `phone` varchar 20
+
+## Address (user favorite addresses)
+* `user_id`
+* `title` 
 * `address`
-* 
+* `lat`
+* `lng`
+* `priority`
+
 
