@@ -4,13 +4,13 @@
 * `phone` varchar 20
 * `lat` float //starting point
 * `lng` float
-* `paytype` tinyint
+* `paytype` tinyint //0 cash, 1 card
 * `note` varchar 500
-* `should_start_at`
 * `status` //0 created, 1 in progress, 2 completed, 3 canceled
+* `should_start_at`
 * `started_at`
 * `finished_at`
-* `duration` smallint 4
+* `duration` smallint
 * `created_by`
 * `created_at`
 * `updated_at`
@@ -21,12 +21,13 @@
 * `user_id`
 * `rating` float
 * `balance` int
-* `on_shift` bool
+* `on_shift` bool //is working today or not
+* `on_duty` bool //is completing zakaz right now or not
 * `type_id`
 * `note` \\plate_number etc
 
 
-## Service_types
+## Service_type
 * `title`
 * `price`
 
@@ -39,17 +40,20 @@
 * `created_at`
 
 ## Destination
+* `zakaz_id`
 * `address` varchar 255
 * `note` varchar 255
 * `lat`
 * `lng`
-* `zakaz_id`
-* `priority` tinyInt 2
+* `priority` tinyInt
 * `arrived_at`
 * `canceled_at`
 
 ## User
 * `phone` varchar 20
+* `name`
+* `img`
+
 
 ## Address (user favorite addresses)
 * `user_id`
