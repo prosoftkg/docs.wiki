@@ -7,6 +7,7 @@
 * `paytype` tinyint
 * `note` varchar 500
 * `should_start_at`
+* `status` //0 created, 1 in progress, 2 completed, 3 canceled
 * `started_at`
 * `finished_at`
 * `duration` smallint 4
