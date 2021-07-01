@@ -29,8 +29,10 @@
 
 ## Service_type
 * `title`
-* `description' varchar 255
+* `description` varchar 255
 * `price`
+* `parent_id` tinyInt //select between group (small, medium, big)
+* `additional` bool //if can be an additional service
 
 ## Rating
 * `zakaz_id`
