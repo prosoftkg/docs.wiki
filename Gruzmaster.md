@@ -15,7 +15,6 @@
 * `created_at`
 * `updated_at`
 * `canceled_at`
-* `canceled_by`
 
 ## Serviceman
 * `user_id`
@@ -24,15 +23,30 @@
 * `on_shift` bool //is working today or not
 * `on_duty` bool //is completing zakaz right now or not
 * `type_id`
-* `note` \\plate_number etc
+* `note` //plate_number etc
 
 
 ## Service_type
 * `title`
 * `description` varchar 255
-* `price`
+* `price` //per hour
 * `parent_id` tinyInt //select between group (small, medium, big)
 * `additional` bool //if can be an additional service
+
+## zakaz_service_type //created by orderer
+* `zakaz_id`
+* `service_type_id`
+* 
+
+## Performance //created when servicemen accept zakaz
+* `zakaz_id`
+* `zakaz_service_type_id`
+* `serviceman_id`
+* `started_at`
+* `finished_at`
+* `duration`
+* `price` //per hour, copied from `service_type`
+* `total_price`
 
 ## Rating
 * `zakaz_id`
