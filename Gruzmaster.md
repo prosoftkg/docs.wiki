@@ -29,6 +29,7 @@
 
 ## Service_type
 * `title`
+* `description' varchar 255
 * `price`
 
 ## Rating
