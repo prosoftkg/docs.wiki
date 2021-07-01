@@ -4,13 +4,13 @@
 * `phone` varchar 20
 * `lat` float //starting point
 * `lng` float
-* `paytype` tinyint //0 cash, 1 card
+* `paytype` tinyint //1 cash, 2 card
 * `note` varchar 500
-* `status` //0 created, 1 in progress, 2 completed, 3 canceled
+* `status` //1 created, 2 in progress, 3 completed, 4 canceled
 * `should_start_at`
 * `started_at`
 * `finished_at`
-* `duration` smallint
+* `duration` smallint //in minutes
 * `created_by`
 * `created_at`
 * `updated_at`
@@ -20,9 +20,9 @@
 * `user_id`
 * `rating` float
 * `balance` int
-* `on_shift` bool //is working today or not
-* `on_duty` bool //is completing zakaz right now or not
-* `type_id`
+* `on_shift` tinyInt //1 working today, 2 not
+* `on_duty` tinyInt //1 completing zakaz right now, 2 not
+* `type_id` //service_type
 * `note` //plate_number etc
 
 
@@ -32,6 +32,7 @@
 * `price` //per hour
 * `parent_id` tinyInt //select between group (small, medium, big)
 * `additional` bool //if can be an additional service
+* `note` varchar 500
 
 ## zakaz_service_type //created by orderer
 * `zakaz_id`
@@ -44,13 +45,13 @@
 * `serviceman_id`
 * `started_at`
 * `finished_at`
-* `duration`
+* `duration` smallInt // in minutes
 * `price` //per hour, copied from `service_type`
 * `total_price`
 
 ## Rating
 * `zakaz_id`
-* `serviceman_id`
+* `performance_id`
 * `rate` float
 * `note` varchar 255
 * `created_by`
