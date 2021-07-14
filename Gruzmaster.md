@@ -6,7 +6,7 @@
 * `lng` float
 * `paytype` tinyint //1 cash, 2 card
 * `note` varchar 500
-* `status` //1 created, 2 in progress, 3 completed, 4 canceled
+* `status` //1 created, 2 accepted, 3 in progress, 4 completed, 5 canceled
 * `should_start_at`
 * `started_at`
 * `finished_at`
